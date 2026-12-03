@@ -1,0 +1,11 @@
+/Lilu.kext/
+/MacKernelSDK
+/build/
+**/DerivedData/
+**/xcuserdata/
+*.xcuserstate
+*.dSYM/
+*.kext/
+*.zip
+.DS_Store
+*.log
