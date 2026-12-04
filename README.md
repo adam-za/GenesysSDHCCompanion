@@ -31,11 +31,11 @@ The companion is optional and not required for reading or writing SD cards.
 
 | Reader | PCI ID | Status |
 |---|---|---|
-| Genesys Logic GL9750 | `17A0:9750` | ✅ Verified on ThinkPad T14 Gen 2i, macOS Sequoia 15.8.3 |
+| Genesys Logic GL9750 | `17A0:9750` | ✅ Verified on ThinkPad T14 Gen 2i, macOS Sequoia 15.8.3, with GenesysSDHC through 0.8.5 |
 | Genesys Logic GL9755 | `17A0:9755` | Untested |
 | Genesys Logic GL9767 | `17A0:9767` | Untested |
 
-The plugin preserves the real PCI identity and does not handle SD card I/O. PCI and Storage reporting may display the model where macOS accepts third-party metadata; the dedicated System Information **Card Reader** category is not currently supported.
+The plugin preserves the real PCI identity and does not handle SD card I/O. It works independently of the main driver's selected transfer mode, including UHS-I and ADMA2. PCI and Storage reporting may display the model where macOS accepts third-party metadata; the dedicated System Information **Card Reader** category is not currently supported.
 
 ## 📦 Installation
 
